@@ -1,0 +1,20 @@
+Time resolution is 1 ps
+Starting test...
+
+TEST: No switches ON
+PASS: 0 0 0 -> light=0
+
+TEST: One switch ON
+PASS: 1 0 0 -> light=0
+PASS: 0 1 0 -> light=0
+PASS: 0 0 1 -> light=0
+
+TEST: Exactly two switches ON
+PASS: 1 1 0 -> light=1
+PASS: 1 0 1 -> light=1
+PASS: 0 1 1 -> light=1
+
+TEST: All switches ON
+PASS: 1 1 1 -> light=0
+Test completed.
+$finish called at time : 98 ns : File "D:/SVL/BEHAVIORAL/tb_light_control_oop.sv" Line 36

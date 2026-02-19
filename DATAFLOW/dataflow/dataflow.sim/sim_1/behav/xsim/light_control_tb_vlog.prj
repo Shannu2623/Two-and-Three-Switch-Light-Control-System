@@ -1,0 +1,12 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  \
+"../../../../../light_control_design_dataflow.sv" \
+"../../../../../light_control_intf.sv" \
+"../../../../../light_control_pkg.sv" \
+"../../../../../light_control_tb.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

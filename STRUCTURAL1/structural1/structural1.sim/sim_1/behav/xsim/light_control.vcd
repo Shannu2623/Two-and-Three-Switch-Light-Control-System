@@ -1,0 +1,62 @@
+$date
+   Mon May  5 13:44:20 2025
+$end
+
+$version
+  2024.2.0
+  $dumpfile ("light_control.vcd") 
+$end
+
+$timescale
+  1ps
+$end
+
+$scope module tb_light_control $end
+$scope module dif $end
+$scope task set_inputs $end
+$upscope $end
+$upscope $end
+$scope module dut $end
+$var wire 1 ! switch1 $end
+$var wire 1 " switch2 $end
+$var wire 1 # light $end
+$var wire 1 $ nor_out $end
+$upscope $end
+$upscope $end
+$scope module glbl $end
+$upscope $end
+$scope module light_control_pkg $end
+$scope task test_base::run_test $end
+$upscope $end
+$scope function test_base::check $end
+$upscope $end
+$scope function light_test::new $end
+$upscope $end
+$scope task light_test::apply_and_check $end
+$upscope $end
+$scope task light_test::run_test $end
+$scope begin Block35_0 $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+
+#0
+$dumpvars
+0!
+0"
+0#
+1$
+$end
+
+#10000
+1"
+1#
+0$
+
+#20000
+1!
+0"
+
+#30000
+1"

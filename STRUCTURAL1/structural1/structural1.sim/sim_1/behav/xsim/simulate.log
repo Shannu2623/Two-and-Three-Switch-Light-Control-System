@@ -1,0 +1,11 @@
+Time resolution is 1 ps
+
+[INFO] Starting NOR-based light control test...
+
+Starting NOR-based light control test...
+[TEST] switch1=0, switch2=0, light=0 (Expected=0)
+[TEST] switch1=0, switch2=1, light=1 (Expected=1)
+[TEST] switch1=1, switch2=0, light=1 (Expected=1)
+[TEST] switch1=1, switch2=1, light=1 (Expected=1)
+Test complete. Errors: 0
+$finish called at time : 90 ns : File "D:/SVL/STRUCTURAL1/tb_light_control.sv" Line 15

@@ -1,0 +1,8 @@
+Time resolution is 1 ps
+Test 1 - No switches ON | Light: 0
+Test 2 - One switch ON | Light: 0
+Test 3 - sw1 and sw2 ON | Light: 1
+Test 4 - sw1 and sw3 ON | Light: 1
+Test 5 - sw2 and sw3 ON | Light: 1
+Test 6 - All switches ON | Light: 0
+$finish called at time : 60 ns : File "D:/SVL/DATAFLOW/light_control_tb.sv" Line 42

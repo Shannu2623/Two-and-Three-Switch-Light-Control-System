@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="light_control_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="light_control_pkg" />
+            <top_module name="light_control_tb" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="43.333 ns"></ZoomStartTime>
+      <ZoomEndTime time="303.334 ns"></ZoomEndTime>
+      <Cursor1Time time="260.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="208"></NameColumnWidth>
+      <ValueColumnWidth column_width="96"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="58" />
+   <wvobject fp_name="/light_control_tb/intf/sw1" type="logic">
+      <obj_property name="ElementShortName">sw1</obj_property>
+      <obj_property name="ObjectShortName">sw1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/intf/sw2" type="logic">
+      <obj_property name="ElementShortName">sw2</obj_property>
+      <obj_property name="ObjectShortName">sw2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/intf/sw3" type="logic">
+      <obj_property name="ElementShortName">sw3</obj_property>
+      <obj_property name="ObjectShortName">sw3</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/intf/light" type="logic">
+      <obj_property name="ElementShortName">light</obj_property>
+      <obj_property name="ObjectShortName">light</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/intf/design_port/sw1" type="logic">
+      <obj_property name="ElementShortName">sw1</obj_property>
+      <obj_property name="ObjectShortName">sw1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/intf/design_port/sw2" type="logic">
+      <obj_property name="ElementShortName">sw2</obj_property>
+      <obj_property name="ObjectShortName">sw2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/intf/design_port/sw3" type="logic">
+      <obj_property name="ElementShortName">sw3</obj_property>
+      <obj_property name="ObjectShortName">sw3</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/intf/design_port/light" type="logic">
+      <obj_property name="ElementShortName">light</obj_property>
+      <obj_property name="ObjectShortName">light</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/intf/tb_port/sw1" type="logic">
+      <obj_property name="ElementShortName">sw1</obj_property>
+      <obj_property name="ObjectShortName">sw1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/intf/tb_port/sw2" type="logic">
+      <obj_property name="ElementShortName">sw2</obj_property>
+      <obj_property name="ObjectShortName">sw2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/intf/tb_port/sw3" type="logic">
+      <obj_property name="ElementShortName">sw3</obj_property>
+      <obj_property name="ObjectShortName">sw3</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/intf/tb_port/light" type="logic">
+      <obj_property name="ElementShortName">light</obj_property>
+      <obj_property name="ObjectShortName">light</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/dut/not_sw1" type="logic">
+      <obj_property name="ElementShortName">not_sw1</obj_property>
+      <obj_property name="ObjectShortName">not_sw1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/dut/not_sw2" type="logic">
+      <obj_property name="ElementShortName">not_sw2</obj_property>
+      <obj_property name="ObjectShortName">not_sw2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/dut/not_sw3" type="logic">
+      <obj_property name="ElementShortName">not_sw3</obj_property>
+      <obj_property name="ObjectShortName">not_sw3</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/dut/and1" type="logic">
+      <obj_property name="ElementShortName">and1</obj_property>
+      <obj_property name="ObjectShortName">and1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/dut/and2" type="logic">
+      <obj_property name="ElementShortName">and2</obj_property>
+      <obj_property name="ObjectShortName">and2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/dut/and3" type="logic">
+      <obj_property name="ElementShortName">and3</obj_property>
+      <obj_property name="ObjectShortName">and3</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/dut/intf/sw1" type="logic">
+      <obj_property name="ElementShortName">sw1</obj_property>
+      <obj_property name="ObjectShortName">sw1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/dut/intf/sw2" type="logic">
+      <obj_property name="ElementShortName">sw2</obj_property>
+      <obj_property name="ObjectShortName">sw2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/dut/intf/sw3" type="logic">
+      <obj_property name="ElementShortName">sw3</obj_property>
+      <obj_property name="ObjectShortName">sw3</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/dut/intf/light" type="logic">
+      <obj_property name="ElementShortName">light</obj_property>
+      <obj_property name="ObjectShortName">light</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/Block45_2/count" type="array">
+      <obj_property name="ElementShortName">count[2:0]</obj_property>
+      <obj_property name="ObjectShortName">count[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/intf/sw1" type="logic">
+      <obj_property name="ElementShortName">sw1</obj_property>
+      <obj_property name="ObjectShortName">sw1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/intf/sw2" type="logic">
+      <obj_property name="ElementShortName">sw2</obj_property>
+      <obj_property name="ObjectShortName">sw2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/intf/sw3" type="logic">
+      <obj_property name="ElementShortName">sw3</obj_property>
+      <obj_property name="ObjectShortName">sw3</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/intf/light" type="logic">
+      <obj_property name="ElementShortName">light</obj_property>
+      <obj_property name="ObjectShortName">light</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/intf/design_port/sw1" type="logic">
+      <obj_property name="ElementShortName">sw1</obj_property>
+      <obj_property name="ObjectShortName">sw1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/intf/design_port/sw2" type="logic">
+      <obj_property name="ElementShortName">sw2</obj_property>
+      <obj_property name="ObjectShortName">sw2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/intf/design_port/sw3" type="logic">
+      <obj_property name="ElementShortName">sw3</obj_property>
+      <obj_property name="ObjectShortName">sw3</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/intf/design_port/light" type="logic">
+      <obj_property name="ElementShortName">light</obj_property>
+      <obj_property name="ObjectShortName">light</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/intf/tb_port/sw1" type="logic">
+      <obj_property name="ElementShortName">sw1</obj_property>
+      <obj_property name="ObjectShortName">sw1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/intf/tb_port/sw2" type="logic">
+      <obj_property name="ElementShortName">sw2</obj_property>
+      <obj_property name="ObjectShortName">sw2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/intf/tb_port/sw3" type="logic">
+      <obj_property name="ElementShortName">sw3</obj_property>
+      <obj_property name="ObjectShortName">sw3</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/intf/tb_port/light" type="logic">
+      <obj_property name="ElementShortName">light</obj_property>
+      <obj_property name="ObjectShortName">light</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/intf/design_port/sw1" type="logic">
+      <obj_property name="ElementShortName">sw1</obj_property>
+      <obj_property name="ObjectShortName">sw1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/intf/design_port/sw2" type="logic">
+      <obj_property name="ElementShortName">sw2</obj_property>
+      <obj_property name="ObjectShortName">sw2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/intf/design_port/sw3" type="logic">
+      <obj_property name="ElementShortName">sw3</obj_property>
+      <obj_property name="ObjectShortName">sw3</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/intf/design_port/light" type="logic">
+      <obj_property name="ElementShortName">light</obj_property>
+      <obj_property name="ObjectShortName">light</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/intf/tb_port/sw1" type="logic">
+      <obj_property name="ElementShortName">sw1</obj_property>
+      <obj_property name="ObjectShortName">sw1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/intf/tb_port/sw2" type="logic">
+      <obj_property name="ElementShortName">sw2</obj_property>
+      <obj_property name="ObjectShortName">sw2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/intf/tb_port/sw3" type="logic">
+      <obj_property name="ElementShortName">sw3</obj_property>
+      <obj_property name="ObjectShortName">sw3</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/intf/tb_port/light" type="logic">
+      <obj_property name="ElementShortName">light</obj_property>
+      <obj_property name="ObjectShortName">light</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/dut/not_sw1" type="logic">
+      <obj_property name="ElementShortName">not_sw1</obj_property>
+      <obj_property name="ObjectShortName">not_sw1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/dut/not_sw2" type="logic">
+      <obj_property name="ElementShortName">not_sw2</obj_property>
+      <obj_property name="ObjectShortName">not_sw2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/dut/not_sw3" type="logic">
+      <obj_property name="ElementShortName">not_sw3</obj_property>
+      <obj_property name="ObjectShortName">not_sw3</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/dut/and1" type="logic">
+      <obj_property name="ElementShortName">and1</obj_property>
+      <obj_property name="ObjectShortName">and1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/dut/and2" type="logic">
+      <obj_property name="ElementShortName">and2</obj_property>
+      <obj_property name="ObjectShortName">and2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/dut/and3" type="logic">
+      <obj_property name="ElementShortName">and3</obj_property>
+      <obj_property name="ObjectShortName">and3</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/dut/intf/sw1" type="logic">
+      <obj_property name="ElementShortName">sw1</obj_property>
+      <obj_property name="ObjectShortName">sw1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/dut/intf/sw2" type="logic">
+      <obj_property name="ElementShortName">sw2</obj_property>
+      <obj_property name="ObjectShortName">sw2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/dut/intf/sw3" type="logic">
+      <obj_property name="ElementShortName">sw3</obj_property>
+      <obj_property name="ObjectShortName">sw3</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/dut/intf/light" type="logic">
+      <obj_property name="ElementShortName">light</obj_property>
+      <obj_property name="ObjectShortName">light</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/dut/intf/sw1" type="logic">
+      <obj_property name="ElementShortName">sw1</obj_property>
+      <obj_property name="ObjectShortName">sw1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/dut/intf/sw2" type="logic">
+      <obj_property name="ElementShortName">sw2</obj_property>
+      <obj_property name="ObjectShortName">sw2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/dut/intf/sw3" type="logic">
+      <obj_property name="ElementShortName">sw3</obj_property>
+      <obj_property name="ObjectShortName">sw3</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/dut/intf/light" type="logic">
+      <obj_property name="ElementShortName">light</obj_property>
+      <obj_property name="ObjectShortName">light</obj_property>
+   </wvobject>
+   <wvobject fp_name="/light_control_tb/Block45_2/count" type="array">
+      <obj_property name="ElementShortName">count[2:0]</obj_property>
+      <obj_property name="ObjectShortName">count[2:0]</obj_property>
+   </wvobject>
+</wave_config>

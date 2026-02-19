@@ -1,0 +1,11 @@
+Vivado Simulator v2024.2.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2024.2/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot light_control_tb_behav xil_defaultlib.light_control_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3291] enum literal 'OFF' width (1) must match enum width (2) [D:/SVL/DATAFLOW/light_control_pkg.sv:4]
+WARNING: [VRFC 10-3291] enum literal 'ON' width (1) must match enum width (2) [D:/SVL/DATAFLOW/light_control_pkg.sv:5]
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel

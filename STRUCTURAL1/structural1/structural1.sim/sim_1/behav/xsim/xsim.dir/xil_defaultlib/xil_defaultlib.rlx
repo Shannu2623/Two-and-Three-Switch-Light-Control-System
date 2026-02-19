@@ -1,0 +1,9 @@
+0.7
+2020.2
+Nov  8 2024
+22:36:57
+D:/SVL/STRUCTURAL1/light_control_nor.sv,1746425491,systemVerilog,,D:/SVL/STRUCTURAL1/light_control_pkg.sv,,light_control_nor,,uvm,,,,,,
+D:/SVL/STRUCTURAL1/light_control_pkg.sv,1746425529,systemVerilog,D:/SVL/STRUCTURAL1/tb_light_control.sv,D:/SVL/STRUCTURAL1/light_if.sv,,light_control_pkg,,uvm,,,,,,
+D:/SVL/STRUCTURAL1/light_if.sv,1746425512,systemVerilog,,D:/SVL/STRUCTURAL1/tb_light_control.sv,,light_if,,uvm,,,,,,
+D:/SVL/STRUCTURAL1/structural1/structural1.sim/sim_1/behav/xsim/glbl.v,1724786425,verilog,,,,glbl,,uvm,,,,,,
+D:/SVL/STRUCTURAL1/tb_light_control.sv,1746425546,systemVerilog,,,,tb_light_control,,uvm,,,,,,

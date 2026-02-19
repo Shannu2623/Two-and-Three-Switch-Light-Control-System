@@ -1,0 +1,88 @@
+$date
+   Thu Feb 19 20:24:56 2026
+$end
+
+$version
+  2024.2.0
+  $dumpfile ("light_output.vcd") 
+$end
+
+$timescale
+  1ps
+$end
+
+$scope module tb_light_control_oop $end
+$scope module lif $end
+$var reg 1 ! switch1 $end
+$var reg 1 " switch2 $end
+$var reg 1 # switch3 $end
+$var reg 1 $ light $end
+$upscope $end
+$scope module dut $end
+$var wire 1 % switch1 $end
+$var wire 1 & switch2 $end
+$var wire 1 ' switch3 $end
+$var reg 1 ( light $end
+$upscope $end
+$scope begin Block24_3 $end
+$var reg 32 ) test $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+
+#0
+$dumpvars
+0!
+0"
+0#
+0$
+0%
+0&
+0'
+0(
+b100001101111110000000000111000 )
+$end
+
+#11000
+1!
+1%
+
+#12000
+0!
+1"
+0%
+1&
+
+#13000
+0"
+1#
+0&
+1'
+
+#44000
+1!
+1"
+0#
+1$
+1%
+1&
+0'
+1(
+
+#45000
+0"
+1#
+0&
+1'
+
+#46000
+0!
+1"
+0%
+1&
+
+#77000
+1!
+0$
+1%
+0(
